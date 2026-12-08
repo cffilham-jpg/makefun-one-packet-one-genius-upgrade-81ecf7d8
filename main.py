@@ -4,11 +4,12 @@ import os
 from pathlib import Path
 
 
-ENTRY = (
-    "Sizzle crushed dried shrimp in butter until crisp, then pour it over "
-    "instant noodles for coral crunch and broth with the deep sweetness of "
-    "roasted prawns."
-)
+# Dried-shrimp butter is the upgrade: it adds crisp texture and concentrated
+# seafood sweetness while remaining practical for a home cook tonight.
+SUBJECT = "Sizzle crushed dried shrimp in butter until crisp, "
+ACTION = "then pour it over instant noodles for coral crunch and "
+FINISH = "broth with the deep sweetness of roasted prawns."
+ENTRY = SUBJECT + ACTION + FINISH
 
 
 def main() -> None:
